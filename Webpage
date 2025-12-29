@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUMSHOQ — кресла мешки</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+header {
+  background: #ffc400;
+  padding: 20px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.subtitle {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.card {
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #ffc400;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<header>YUMSHOQ</header>
+<div class="subtitle">Мягкие и удобные кресла-мешки в Ташкенте</div>
+
+<div class="card">
+  <h3>Кресло-мешок Classic</h3>
+  <div class="price">550 000 сум</div>
+  <button onclick="order()">Заказать в Telegram</button>
+</div>
+
+<div class="card">
+  <h3>Кресло-мешок Comfort</h3>
+  <div class="price">550 000 сум</div>
+  <button onclick="order()">Заказать в Telegram</button>
+</div>
+
+<div class="card">
+  <h3>Кресло-мешок Premium</h3>
+  <div class="price">550 000 сум</div>
+  <button onclick="order()">Заказать в Telegram</button>
+</div>
+
+<footer>
+📍 Ташкент<br>
+Связь: Telegram @yumshoq_sales
+</footer>
+
+<script>
+function order() {
+  window.location.href = "https://t.me/yumshoq_sales";
+}
+</script>
+
+</body>
+</html>
